@@ -9,7 +9,7 @@ done
 
 #mientras el valor, este entre (condicion)
 for i in {1..10}; do
-    echo "Hello Friend"
+    echo "Hola amigo"
 done
 
 
